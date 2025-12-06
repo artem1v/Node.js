@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Иван",
+    "email": "ivan@example.com",
+    "role": "developer"
+  },
+  {
+    "id": 2,
+    "name": "Мария",
+    "email": "maria@example.com",
+    "role": "designer"
+  },
+  {
+    "id": 3,
+    "name": "Алексей",
+    "email": "alexey@example.com",
+    "role": "manager"
+  },
+  {
+    "id": 4,
+    "name": "Елена",
+    "email": "elena@example.com",
+    "role": "developer"
+  },
+  {
+    "id": 5,
+    "name": "Дмитрий",
+    "email": "dmitry@example.com",
+    "role": "tester"
+  }
+]
