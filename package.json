@@ -1,0 +1,20 @@
+{
+  "name": "nodejs-homework",
+  "version": "1.0.0",
+  "description": "Домашнее задание по Node.js",
+  "main": "server.js",
+  "scripts": {
+    "dev": "cross-env PORT=3003 nodemon server.js",
+    "start": "cross-env PORT=3003 node server.js"
+  
+  },
+  "dependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}
